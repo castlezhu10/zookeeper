@@ -1,1 +1,1 @@
-FROM zookeeper:3.8.2
+FROM bitnami/zookeeper:3.8.2
