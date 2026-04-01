@@ -1,1 +1,1 @@
-FORM bitnami/zookeeper:3.8.2
+FORM zookeeper:3.8.2
