@@ -1,1 +1,1 @@
-FORM zookeeper:3.8.2
+FROM zookeeper:3.8.2
